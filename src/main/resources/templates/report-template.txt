@@ -1,0 +1,13 @@
+===================================
+Environment : %s
+Company     : %s
+Timezone    : %s
+
+Features
+---------
+Attendance      : %s
+Direct Selling  : %s
+Loyalty         : %s
+
+Mail            : %s
+===================================
